@@ -1,0 +1,28 @@
+server:
+  proxy_port: 9088
+  web_port: 9089
+  base_url: "https://ark.cn-beijing.volces.com/api/v3"
+
+models:
+  priority:
+    - doubao-seed-2-0-code-preview-260215
+    - doubao-seed-2-0-pro-260215
+    - doubao-seed-2-0-mini-260215
+    - doubao-seed-2-0-lite-260215
+    - doubao-seed-1-8-251228
+    - deepseek-v3-2-251201
+    - glm-4-7-251222
+  daily_quota: 500000
+
+api_keys:
+  - "your-api-key-here"
+
+database:
+  path: "./data/proxy.db"
+
+reset:
+  timezone: "Asia/Shanghai"
+
+auth:
+  access_key: ""
+  secret_key: ""
